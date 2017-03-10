@@ -5,7 +5,7 @@
 #Important knowlege
 + To get data in some format via API you need to set such "Accept" header in request, f.e.: 
 >GET http://localhost:3333/api/Values/
->Accept: application/json
+Accept: application/json
 
 + To get token you should send request to 
 >POST http://localhost:3333/api/Token
