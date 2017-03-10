@@ -28,21 +28,23 @@
 
 ## server
 + ApiController's methods can return plain objects  
-    // GET api/values/5
-    public string Get(int id)
+    
+        // GET api/values/5
+        public string Get(int id)
         {
             return "value";
         }
+
 or return HttpResponse  
-    public HttpResponseMessage Get(int id)
+
+        public HttpResponseMessage Get(int id)
         {
             if (predicate)
             {
-                 return Request.CreateResponse<string>(HttpStatusCode.OK, "value");
+                return Request.CreateResponse<string>(HttpStatusCode.OK, "value");
             } 
             else
             {
-                 return Request.CreateErrorResponse(HttpStatusCode.NotFound, "Item not found");
+                return Request.CreateErrorResponse(HttpStatusCode.NotFound, "Item not found");
             } 
-
         }
