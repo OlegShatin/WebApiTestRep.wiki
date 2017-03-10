@@ -3,6 +3,9 @@
 * How connect auth server to main db? 
 
 #Important knowlege
+## common
+a lot of video with explaination:
+https://www.asp.net/web-api/videos/pluralsight-introduction-to-the-aspnet-web-api
 ## client
 + To get data in some format via API you need to set such "Accept" header in request, f.e.: 
 > GET http://localhost:3333/api/Values/  
