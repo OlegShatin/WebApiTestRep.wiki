@@ -27,7 +27,7 @@
 > Authorization: Bearer 5Fk-YcIuLzJgunsBKww_y3Smy_UWZos9Mig5nicD_v....very.long.token....
 
 ## server
-+ ApiController's methods can return plain objects 
++ ApiController's methods can return plain objects  
     // GET api/values/5
         public string Get(int id)
         {
