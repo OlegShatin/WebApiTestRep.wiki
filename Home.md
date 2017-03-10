@@ -29,7 +29,7 @@
 ## server
 + ApiController's methods can return plain objects  
     // GET api/values/5
-        public string Get(int id)
+    public string Get(int id)
         {
             return "value";
         }
