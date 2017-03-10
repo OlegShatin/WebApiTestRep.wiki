@@ -8,9 +8,9 @@
 > Accept: application/json
 
 + To get token you should send request to 
-> POST http://localhost:3333/api/Token
-> Content-Type: application/x-www-form-urlencoded
-> BODY:
+> POST http://localhost:3333/api/Token  
+> Content-Type: application/x-www-form-urlencoded  
+> BODY:  
 > grant_type=password&username=registered_email@mail.ru&password=Aa123456_
 
 + To authorize you via token, you should send it in headers of request:
