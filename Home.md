@@ -3,6 +3,7 @@
 * How connect auth server to main db? 
 
 #Important knowlege
+## client
 + To get data in some format via API you need to set such "Accept" header in request, f.e.: 
 > GET http://localhost:3333/api/Values/  
 > Accept: application/json
@@ -24,3 +25,24 @@
 
 + To authorize you via token, you should send it in headers of request:
 > Authorization: Bearer 5Fk-YcIuLzJgunsBKww_y3Smy_UWZos9Mig5nicD_v....very.long.token....
+
+## server
++ ApiController's methods can return plain objects 
+    // GET api/values/5
+        public string Get(int id)
+        {
+            return "value";
+        }
+or return HttpResponse
+    public HttpResponseMessage Get(int id)
+        {
+            if (predicate)
+            {
+                 return Request.CreateResponse<string>(HttpStatusCode.OK, "value");
+            } 
+            else
+            {
+                 return Request.CreateErrorResponse(HttpStatusCode.NotFound, "Item not found");
+            } 
+
+        }
