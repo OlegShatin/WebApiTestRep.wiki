@@ -51,3 +51,4 @@ or return HttpResponse
                 return Request.CreateErrorResponse(HttpStatusCode.NotFound, "Item not found");
             } 
         }
+![ApiController Structure](http://s45.radikal.ru/i109/1703/72/241240f643e1.png)
