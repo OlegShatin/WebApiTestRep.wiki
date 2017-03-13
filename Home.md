@@ -44,7 +44,7 @@ or return HttpResponse
         {
             if (predicate)
             {
-                return Request.CreateResponse<string>(HttpStatusCode.OK, "value");
+                return Request.CreateResponse<Object>(HttpStatusCode.OK, new Object());
             } 
             else
             {
